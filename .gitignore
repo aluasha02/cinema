@@ -1,0 +1,10 @@
+# Пароль от базы данных не должен попасть в репозиторий
+src/main/resources/db.properties
+
+# Сборка и отчёты программы
+target/
+reports/
+
+# IntelliJ IDEA
+.idea/
+*.iml

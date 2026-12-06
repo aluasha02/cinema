@@ -1,0 +1,4 @@
+# Скопируйте этот файл в db.properties и впишите свои данные
+db.url=jdbc:mysql://localhost:3306/cinema?allowPublicKeyRetrieval=true
+db.user=root
+db.password=YOUR_PASSWORD
